@@ -1,0 +1,382 @@
+Four Schools of
+Software Testing
+bret@pettichord.com
+www.pettichord.com
+Austin SPIN, February 2004
+Copyright © 2003-2004 Bret Pettichord. All rights reserved.
+
+
+2
+Why Classify Testing Doctrines
+into Schools?
+Understand why testing experts disagree
+! Not simply a matter of personality or experience
+! There are often underlying reasons for
+disagreement
+Improve the basis for debate
+! Differences in values may explain why we favor
+different policies
+Explain how my school differs from the others
+! What makes context-driven testing different?
+Butitcanleadtooversimplification
+
+
+3
+A school is not a technique
+A school is defined by
+! Standards of criticism
+! Exemplar techniques
+! Hierarchies of values
+Based on affinity rather than common
+dogma
+What is a School?
+
+
+4
+Schools of Psychology
+Structural
+! James
+Behavioral
+! Watson, Skinner,
+Pavlov
+Gestalt
+! Wertheimer
+Psychoanalytic
+! Freud, Jung
+Cognitive
+! Piaget
+Humanistic
+! Rogers, Maslow
+
+
+5
+4 Views of Testing
+Analytic School
+sees testing as rigorous
+and technical with many
+proponents in academia
+Routine School
+sees testing as a way to
+measure progress with
+emphasis on cost and
+repeatable standards
+Quality School
+emphasizes process,
+policing developers and
+acting as the
+gatekeeper
+Context-Driven School
+emphasizes people,
+setting out to find the
+bugs that will be most
+important to
+stakeholders
+
+
+6
+Analytic School: Core Beliefs
+Software is a logical artifact
+Testing is a branch of CS/Mathematics
+! Objective, rigorous, comprehensive
+Testing techniques must have a logico
+mathematical form
+! “one right answer”
+Testing is technical
+Key Question:
+Whichtechniquesshouldweuse?
+
+
+7
+Analytic School Exemplar
+Code Coverage
+! aka “Structural” testing
+! Dozens of code-coverage metrics have
+been designed and compared
+! Provides an objective measure of testing
+
+
+8
+Analytic School
+Implications
+! Require precise and detailed specifications
+! Testers verify whether the software
+conforms to its specification
+! Anything else isn’t testing
+Most prevalent
+! Academia
+! High-reliability industry (e.g. Telecom)
+
+
+9
+Routine School: Core Beliefs
+Testing must be managed
+! Predictable, repeatable, planned
+Testing must be cost-effective
+! Low-skilled workers require direction
+Testing validates the product
+Testing measures development progress
+Key Questions:
+Howcanwemeasurewhetherwe’remaking
+progress?Whenwillwebedone.
+
+
+10
+Routine School: Exemplar
+Requirements Validation
+! Make sure that every requirement has
+been tested
+
+
+11
+Routine School
+Implications
+! Require clear boundaries between testing and
+other activities (start/stop criteria)
+! Resist changing plans (complicates progress
+tracking)
+! Software testing assembly line (V-model)
+! Accept management assumptions about testing
+! Encourage standards, “best practices,” and
+certification
+Most Prevalent
+! IT projects, esp. under stress
+! Government projects
+
+
+12
+Quality School: Core Beliefs
+Software quality requires discipline
+Testing determines whether development
+processes are being followed.
+Testers may need to police developers to
+follow the rules.
+Testers have to protect users from bad
+software.
+Key Question:
+Arewefollowingagoodprocess?
+
+
+13
+Quality School Exemplar
+The Gatekeeper
+! The software isn’t ready until QA says it’s
+ready
+
+
+14
+Quality School
+Implications
+! Prefer “Quality Assurance” over “Testing”
+! Testing is a stepping stone to “process
+improvement”
+! May alienate developers
+Most Prevalent
+! Large bureaucracies
+! Organizations under stress
+
+
+15
+Context-Driven School:
+Core Beliefs
+Software is created by people. People set the
+context.
+Testing finds bugs. A bug is anything that
+could bug a stakeholder.
+Testing provides information to the project
+Testing is a skilled, mental activity
+Testing is multidisciplinary
+Key Question:
+Whattestingwouldbemostvaluableright
+now?
+
+
+16
+Context-Driven School Exemplar
+Exploratory Testing
+! Concurrent test design and test execution
+! Rapid learning
+
+
+17
+Context-Driven School
+Implications
+! Expect changes. Adapt testing plans based on test
+results.
+! Effectiveness of test strategies can only be
+determined with field research
+! Testing research requires empirical and
+psychological study
+! Focus on skill over practice
+Most Prominent
+! Commercial, Market-driven Software
+
+
+18
+What is Testing?
+Analytic School says
+! A branch of computer science and mathematics
+Routine School says
+! A managed process
+Quality School says
+! A branch of software quality assurance
+Context-Driven School says
+! A branch of development
+
+
+19
+Testing the Triangle Program
+The Triangle Program
+Takes three inputs:
+! the sides of a
+triangle
+Determines the type
+of triangle:
+! isosceles,
+! scalene, or
+! equilateral
+Howmanytests
+shouldyourun?
+Author Tests
+Beck 6
+Binder 65
+Jorgenson 35
+Hetzel 28
+
+
+20
+Four Views of Risk-Based Testing
+Analytic
+! Use operational
+profiles
+! Calculate reliability
+Routine
+! Key risk: failure to
+meet schedules
+(project risk)
+! Top down
+assessment of
+feature risks
+Quality
+! Uncover projectrisks
+! Prove that project is
+out of control
+Context-Driven
+! Testing develops
+team understanding
+of risks
+! Develop testers’
+ability to design tests
+for identified risks
+
+
+21
+Why I Like My School
+Consider the triangle problem. There is no
+correct answer!
+You can choose an approach based on
+personal values
+! Intellectual propriety
+! “Industry standards”
+! Placating management
+Or, you can try something and then see how
+well it worked!
+Context-drivenhastesterslearningastheytest
+
+
+22
+Controversy:
+Usability Testing
+FOR
+Context-Driven School
+! Definitely do it.
+! Usability bugs are bugs.
+Routine School
+! Do it when there are
+usability requirements.
+Quality School
+! Reluctant.
+! Hard to prove non
+compliance.
+AGAINST
+Analytic School
+! Not a form of
+testing.
+! Outside the
+testing skill set.
+! Actually a design
+activity
+
+
+23
+Controversy:
+Testing Without Specs
+FOR
+Context-Driven
+School
+! Do what you can to
+be useful
+! Ask questions if
+necessary
+! Dig up “hidden”
+specs
+AGAINST
+Analytical School
+! Impossible
+Routine School
+! Some kind of spec is
+necessary
+Quality School
+! Force developers to
+follow the process
+
+
+24
+Controversy:
+Tester Certification
+FOR
+Routine School
+! Make testers easier
+to hire, train and
+manage
+Quality School
+! Increase status
+AGAINST
+Context-Driven
+School
+! Existing certifications
+are based on
+doctrine, not skill
+Analytic School
+! Prefer university
+degrees over
+certification
+
+
+25
+Open Questions
+What happens when people of different
+schools work together?
+Can we cross-fertilize between schools?
+Is test-driven development a new
+school of testing?
+Do I have to pick a school?
+Thanks for reviews and discussions: James Bach, Rex Black, Michael
+Bolton, Ross Collard, Kathy Iberle, Cem Kaner, Brian Marick, Wayne
+Middleton, Tim Van Tongeren, and the participants of the 2003
+Workshop on Teaching Software Testing at Florida Tech, the 2003
+Pacific Northwest Software Quality Conference, and the 2003
+Software Testing Australia New Zealand conferences.
+
+
+26
+Learn more about
+Context-Driven Testing
+LessonsLearnedinSoftwareTesting:
+AContext-DrivenApproach
+! Cem Kaner, James Bach & Bret Pettichord
+Mailing List
+! http://groups.yahoo.com/group/software-testing/
+Wiki
+! http://www.context-driven-testing.com/wiki/
+Join the Austin-Testing list
+! http://groups.yahoo.com/group/austin-testing/
